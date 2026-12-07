@@ -31,7 +31,7 @@
     "oxlint": "^1.69.0",
     "playwright": "^1.65.2",
     "postcss": "^8.5.34",
-    "tailwindcss": "^4.3.2",
+    "tailwindcss": "^4.3.5",
     "typescript": "~7.0.2",
     "vite": "^8.1.0"
   }
