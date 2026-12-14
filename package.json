@@ -16,7 +16,7 @@
     "react-player": "^3.4.0",
     "satellite.js": "^7.0.1",
     "three": "^0.187.0",
-    "three-globe": "^2.45.2",
+    "three-globe": "^2.45.7",
     "three-stdlib": "^2.36.1"
   },
   "devDependencies": {
